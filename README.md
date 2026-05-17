@@ -1,0 +1,1 @@
+# strukturdata_8_GRAPH-Python
